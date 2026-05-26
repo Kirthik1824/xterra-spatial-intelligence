@@ -1,0 +1,74 @@
+# ============================================================
+# xTerra Robotics Spatial Intelligence — .gitignore
+# ============================================================
+
+# ----- Raw Data (too large for git, 12GB+) -----
+data/
+
+# ----- Large Binary Map Outputs (use Git LFS or share externally) -----
+outputs/*.pcd
+outputs/*.ply
+outputs/*.db
+outputs/*.db3
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ----- Virtual Environments -----
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.conda
+
+# ----- Jupyter Notebooks -----
+.ipynb_checkpoints
+*.ipynb
+
+# ----- OS Files -----
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ----- IDE / Editor -----
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# ----- Logs -----
+*.log
+logs/
+
+# ----- Temporary / Scratch -----
+tmp/
+temp/
+scratch/
+
+# ----- BUT keep these outputs (images, yaml, json, sqlite) -----
+!outputs/*.png
+!outputs/*.jpg
+!outputs/*.yaml
+!outputs/*.json
+!outputs/*.sqlite
+!outputs/*.pgm
