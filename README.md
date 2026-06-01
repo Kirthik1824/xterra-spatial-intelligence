@@ -1,7 +1,5 @@
-# xTerra Robotics — Spatial Intelligence Assignment
+# Spatial Intelligence
 
-> **Candidate:** Kirthik M  
-> **Assignment:** Spatial Intelligence Layer from Raw Sensor Data  
 > **Dataset:** `mrl_demo_slam_4` — 12.8 min ROS 2 bag, Livox Mid-360 LiDAR + IMU + RGB Camera  
 > **Environment:** `conda activate xterra` (Python 3.10)
 
@@ -9,7 +7,7 @@
 
 ## What This Project Does
 
-This project builds a **complete spatial intelligence layer** from raw ROS 2 bag data recorded on xTerra Robotics platforms. Given only sensor streams (LiDAR + IMU + Camera), it produces:
+This project builds a **complete spatial intelligence layer** from raw ROS 2 bag data recorded. Given only sensor streams (LiDAR + IMU + Camera), it produces:
 
 | Output | File | Description |
 |---|---|---|
